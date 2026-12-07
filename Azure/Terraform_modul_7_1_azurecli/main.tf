@@ -5,7 +5,7 @@ resource "random_string" "sfx" {
 }
 
 resource "azurerm_resource_group" "rg" {
-  name     = "rg-sages-lab-tf-modul7"
+  name     = "rg-sages-lab-tf-modul7-przemek"
   location = var.location
 }
 
