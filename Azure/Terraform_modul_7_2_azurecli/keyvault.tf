@@ -1,5 +1,5 @@
 resource "azurerm_key_vault" "kv" {
-  name                       = "sages-kv-tf-modul7-przemek"
+  name                       = "sages-kv-tf-modul7"
   location                   = data.azurerm_resource_group.rg.location
   resource_group_name        = data.azurerm_resource_group.rg.name
   tenant_id                  = data.azurerm_client_config.me.tenant_id

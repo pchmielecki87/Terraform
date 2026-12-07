@@ -2,8 +2,8 @@ provider "azurerm" {
   features {}
 }
 
-variable "storage_account_name" { type = string }
-variable "kv_name" { type = string }
+variable "storage_account_name" { type = string } #stlabeydcp
+# variable "kv_name" { type = string }
 
 data "azurerm_client_config" "me" {}
 
